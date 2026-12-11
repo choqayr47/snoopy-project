@@ -10,7 +10,7 @@ Snoopy doit récupérer les 4 oiseaux de chaque niveau en moins de 120 secondes,
 | Membre 1 (CHOQAYR Nourddine) | `feature/game` | `game.h`, `game.c` | Niveau 1 |
 | Membre 2 (ANOUNOU IMRANE) | `feature/ui` | `console.h/.c`, `render.h/.c`, `play.h/.c` | Niveau 2 |
 | Membre 3 (BOUTARAMT Mustapha) | `feature/storage` | `save.h/.c`, `score.h/.c`, `password.h/.c` | Niveau 3 |
-| Membre 4 (NOM) | `feature/menu-levels` | `level.h/.c`, `menu.h/.c`, `main.c` | Niveaux 4 et 5 |
+| Membre 4 (AFJDGHIGH Issam) | `feature/menu-levels` | `level.h/.c`, `menu.h/.c`, `main.c` | Niveaux 4 et 5 |
 
 `config.h`, `types.h` et le dossier `levels/` sont communs (commit initial sur `main`).
 Toute modification de `config.h` ou `types.h` se fait après accord de toute l'équipe.
